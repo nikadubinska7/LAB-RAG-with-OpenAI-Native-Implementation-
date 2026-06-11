@@ -1,4 +1,6 @@
-Project Structure
+## Project Structure
+
+```text
 .
 ├── data/
 │   └── sample_document.txt       # Example source document used by the RAG system
@@ -10,4 +12,5 @@ Project Structure
 ├── .env.example                  # Template for required environment variables
 ├── .env                          # Local environment variables; not committed to GitHub
 ├── .gitignore                    # Files and folders excluded from Git
-└── .venv/                        # Local virtual environment; not committed 
+└── .venv/                        # Local virtual environment; not committed to GitHub
+```
