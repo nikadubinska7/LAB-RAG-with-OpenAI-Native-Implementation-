@@ -1,0 +1,5 @@
+Retrieval-Augmented Generation, or RAG, is a technique that combines information retrieval with language generation. Instead of asking a language model to rely only on its internal knowledge, RAG first searches a document collection for relevant context. The retrieved context is then passed to the model together with the user question.
+
+A typical RAG pipeline has four main stages: document loading, chunking, embedding, and retrieval-based generation. First, documents are loaded from files such as PDFs or text files. Second, long documents are split into smaller chunks. Third, each chunk is converted into an embedding vector. Fourth, when a user asks a question, the system embeds the question, finds similar chunks, and sends those chunks to the language model as context.
+
+Chunking is important because language models and embedding models have token limits. Smaller chunks are easier to search, but chunks that are too small may lose context. Larger chunks preserve more context, but they may reduce retrieval precision. A good RAG system balances chunk size and overlap.
